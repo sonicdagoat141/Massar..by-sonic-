@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: dark;
+  --bg: #0b0d12;
+  --s1: #141821;
+  --s2: #1b2030;
+  --line: #252b3b;
+  --tx: #eef0f6;
+  --mut: #8a92a6;
+  --ac: #6ee7a8;
+  --ac2: #38bdf8;
+  --hi: #fb7185;
+  --md: #fbbf24;
+  --lo: #60a5fa;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  min-height: 100%;
+  background-color: var(--bg);
+  color: var(--tx);
+  font-family: "Cairo", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+body {
+  background-image: radial-gradient(900px 400px at 50% -100px, color-mix(in srgb, var(--ac2) 18%, transparent), transparent);
+  background-repeat: no-repeat;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.font-mono-num {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom, 0px));
+}
+
+.pt-safe {
+  padding-top: max(1rem, env(safe-area-inset-top, 0px));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Masaar | مسار",
+  "description": "منظم يومي ثنائي اللغة للجدول بالساعة، المهام، مؤقت بومودورو للتركيز، العادات، ومؤقت الامتحانات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
